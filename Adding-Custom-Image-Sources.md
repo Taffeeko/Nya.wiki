@@ -26,6 +26,7 @@ Custom image sources can be defined in the CustomImageSources.json, stored in `.
 ``NsfwEndpoints`` A string valued list of NSFW endpoints which the API supports. List can be empty but is required
 
 ### JSON File Example
+This example demonstrates how to add support for [Cataas](https://cataas.com/) to Nya. Copy the code below and paste it into your CustomImageSources.json file.
 ```
 {
   "_comment": "Here you can add your own APIs to Nya! More info: https://github.com/Sirspam/Nya/wiki/Adding-Custom-Image-Sources",
