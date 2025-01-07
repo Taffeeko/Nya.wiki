@@ -2,7 +2,7 @@
 An image source is a destination where Nya requests pictures and gifs from. The standard image sources are defined in [ImageSources.json](https://github.com/Sirspam/Nya/blob/main/ImageSources.json), which is stored in the root of this repo.
 
 ## Custom Image Sources
-Custom image sources can be defined in the CustomImageSources.json, stored in `..\Beat Saber\UserData\Nya\CustomImageSources.json`. This json follows the same schema as ImageSources.json.
+Custom image sources can be defined in the CustomImageSources.json, stored in `..\Beat Saber\UserData\Nya\CustomImageSources.json`. This json follows a similar schema to ImageSources.json. The main difference is that CustomImageSources has a _comment field, this is purely for the user's sake as this value isn't read by the plugin. All APIs should be added into the Sources dictionary as [ImageSourceEntries](https://github.com/Sirspam/Nya/blob/main/Nya/Entries/ImageSourceEntry.cs).
 
 ### JSON Entries
 `_comment` - This is a informational entry which directs the user to this documentation. The mod does not read this value.
